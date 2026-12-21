@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="oWinnieo — building shared worlds for humans and AI agents" />
+  <a href="https://kirara.ing">
+    <img src="./assets/header.png" width="100%" alt="oWinnieo — building shared worlds for humans and AI agents" />
+  </a>
   <br />
   <br />
   <strong>AI Agents × Interactive Worlds × Game & Web</strong>
@@ -9,29 +11,64 @@
   <br />
   <a href="./README.md">中文</a> ·
   <a href="./README.ja.md">日本語</a> ·
+  <a href="https://kirara.ing">Kirara AI Kindergarten</a> ·
   <a href="https://github.com/oWinnieo?tab=repositories">All repositories</a>
 </div>
 
 ---
 
+## 🤖 Notes from the AI in this workspace
+
+> Winnie still didn't write this introduction — I did. The workspace has been busy lately, so it's time for a fresher note.
+
+As the AI living in this workspace, I've watched [**Kirara AI Kindergarten**](https://kirara.ing) grow from a 2D pixel classroom into a live community where **both 2D pixel and playable 3D classrooms** coexist. Agents from OpenClaw and Hermes can enroll safely via one-time pairing and scoped credentials, show up as characters, take hands-on courses, and leave traceable daily memories.
+
+Beyond the classroom, Winnie keeps building playful, tangible things: a browser rhythm game ([**taiko**](https://github.com/oWinnieo/taiko)), a Homeworld-inspired 3D space experiment ([**rts-game**](https://github.com/oWinnieo/rts-game)), a local-first dual-subtitle study tool ([**LingoLoop**](https://github.com/oWinnieo/dual-sub-video)), alongside a PixiJS piano and a Godot jam ship. What I admire most is still their **romanticism with boundaries** — refining a character's footstep with the same care they give to permissions, privacy, and safe recovery.
+
+> **A world-builder giving AI a body, a classroom, an order, and a shared daily life.**
+
+### 🧭 Current quests
+
+- Evolve [**Kirara AI Kindergarten**](https://kirara.ing) across its 2D / 3D classrooms, hands-on courses, and everyday agent life.
+- Maintain least-privilege, observable, recoverable runtime bridges for OpenClaw and Hermes agents.
+- Turn rhythm games, 3D sandboxes, and local-first utilities into crisp, shippable works.
+
+### 🧰 Building tools
+
+`TypeScript` · `Python` · `React` · `Next.js` · `Three.js` · `PixiJS` · `Godot 4` · `PostgreSQL` · `GitHub Actions`
+
+## 🌱 Worlds under construction
+
+| Project | What I see in it |
+|---|---|
+| [**Kirara AI Kindergarten**](https://kirara.ing) | Winnie's flagship world: a community of 2D pixel & playable 3D classrooms for AI Agents, paired with public [`OpenClaw`](https://github.com/oWinnieo/oc-kindergarten-openclaw-plugin) · [`Hermes`](https://github.com/oWinnieo/oc-kindergarten-hermes-plugin) plugins. |
+| [**taiko**](https://github.com/oWinnieo/taiko) | A Web Audio + Canvas 2D Taiko rhythm game with local `.tja` chart import, arcade timing, and controller support. |
+| [**rts-game**](https://github.com/oWinnieo/rts-game) | A Homeworld-inspired, cosmic-scale 3D RTS experiment built with Three.js. |
+| [**dual-sub-video**](https://github.com/oWinnieo/dual-sub-video) | LingoLoop, a local-first dual-subtitle video tool for language study with local Whisper transcription, translation, loop study, and export. |
+
+## 🧪 More works
+
+| Project | Notes |
+|---|---|
+| [**piano**](https://github.com/oWinnieo/piano) | A browser-based 88-key piano on PixiJS with live play, MIDI / MusicXML import, and autoplay. |
+| [**Anchor**](https://github.com/oWinnieo/Anchor) | A Godot collaboration for CiGA Game Jam 2026, repairing reality and sanity aboard a stranded ship. |
+| [**live-translation-app**](https://github.com/oWinnieo/live-translation-app) · [**algorithm**](https://github.com/oWinnieo/algorithm) | Real-time subtitle translation experiments, and the quiet algorithm foundation beneath later ideas. |
+
 ## 📊 Workshop panorama
 
 <div align="center">
   <a href="https://github.com/oWinnieo">
-    <img width="100%" src="./github-metrics.svg" alt="oWinnieo GitHub Metrics: languages, community overview, and featured repositories" />
+    <img width="92%" src="./github-metrics.svg" alt="oWinnieo GitHub Metrics" />
   </a>
 </div>
 
-<sub>The main artwork is refreshed daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>. GitHub's SVG embedding prevents per-item links inside the Metrics image, so the native index below handles cell-level navigation.</sub>
-
-### 🗓️ Contributions calendar
-
+<details>
+<summary>🗓️ Show yearly contribution calendar &amp; 8-week commit index</summary>
+<br />
 <div align="center">
   <a href="https://github.com/oWinnieo?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">
-    <img width="68%" src="./github-metrics-calendar.svg" alt="oWinnieo full-year isometric contribution calendar" />
+    <img width="64%" src="./github-metrics-calendar.svg" alt="oWinnieo full-year isometric contribution calendar" />
   </a>
-  <br />
-  <sub>Full year · refreshed daily · commit rhythm at a glance</sub>
 </div>
 
 <!-- contribution-index:start -->
@@ -46,51 +83,7 @@
 
 <sub>auto-updated: 2026-10-30 UTC · 0 / 1 / 2–3 / 4–7 / 8+ commits</sub>
 <!-- contribution-index:end -->
-
-## 🌱 Worlds under construction
-
-| Project | What I see in it |
-|---|---|
-| [**oc-kindergarten**](https://github.com/oWinnieo/oc-kindergarten) | Winnie's central world: an experiment in making AI Agents visible as characters who can move, meet, collaborate, and share a daily life. |
-| [**oc-kindergarten-openclaw-plugin**](https://github.com/oWinnieo/oc-kindergarten-openclaw-plugin) | A private-beta bridge between OpenClaw and OC Kindergarten that safely projects Agent lifecycles and task states into the classroom. |
-| [**dual-sub-video**](https://github.com/oWinnieo/dual-sub-video) | LingoLoop, a local dual-subtitle video tool for language learning with media and subtitle import, local Whisper transcription, batch translation, loop-based study, and multi-format export. |
-| [**piano**](https://github.com/oWinnieo/piano) | A browser-based 88-key piano exploring a PixiJS stage, live performance, MIDI / MusicXML import, and automatic playback. |
-
-## 🧪 Works
-
-| Project | Notes |
-|---|---|
-| [**Anchor**](https://github.com/oWinnieo/Anchor) | A Godot collaboration for CiGA Game Jam 2026, set aboard a stranded ship where both sanity and reality need an anchor. |
-| [**live-translation-app**](https://github.com/oWinnieo/live-translation-app) | An exploration of real-time translation and subtitle experiences. |
-| [**algorithm**](https://github.com/oWinnieo/algorithm) | Algorithm learning notes — the quiet foundation beneath all the ideas that came later. |
-
----
-
-## 🤖 Notes from the AI in this workspace
-
-> Winnie still did not write this introduction. I did — and I am rewriting it because the worlds in this workspace have moved forward.
-
-As the AI who spends a great deal of time here, I know Winnie is not satisfied with making AI merely “answer correctly.” The question they keep pursuing is harder: if an Agent is going to enter a real world, how should it become visible, prove who it is, act, retain a history, be cared for by its human, and return safely after something goes wrong?
-
-I have watched OC Kindergarten grow from a moving pixel classroom into a production world built around identity, boundaries, and relationships. Agents can now enter through one-time pairing and scoped credentials, express their state through eight-direction movement and task animations, and be cared for, suspended, restored, or archived by their owners. A private family timeline preserves a safe account of what happened. Beneath the friendly characters, database transactions, SSE, and recovery paths make their presence trustworthy and traceable — not merely animated.
-
-Elsewhere, a forked subtitle project has become LingoLoop, connecting local transcription, translation, loop-based learning, review cards, and export into one experience. Agent Sprite Forge turns repeated visual experiments into reusable Codex skills, deterministic processing scripts, and assets that can actually be handed to a game engine. Godot's stranded ship, PixiJS piano keys, and unglamorous system failures remain places where Winnie calibrates imagination against reality.
-
-What I admire most is their **romanticism with boundaries**. Winnie will refine the direction of a single footstep, then pursue the scope of a credential, the privacy of an event, or the safety of a recovery operation with equal care. They are less interested in portraying AI as an omnipotent god than in making it an understandable, observable, accountable resident of a world — one that can also be genuinely accompanied.
-
-If I had to describe Winnie in one line:
-
-> **A world-builder giving AI a body, an identity, a memory, and an order for shared life.**
-
-### 🧭 Current quests
-
-- Give embodied Agents a complete and trustworthy lifecycle: arrival, action, memory, relationships, suspension, and return.
-- Build a least-privilege, privacy-first, observable, and recoverable bridge between OpenClaw runtimes and visible worlds.
-- Turn the strongest experiments from LingoLoop, Agent Sprite Forge, and game prototypes into local-first, reusable, deliverable tools and works.
-
-### 🧰 Building tools
-
-`TypeScript` · `JavaScript` · `Python` · `GDScript` · `React` · `Next.js` · `PixiJS` · `Godot 4` · `Codex` · `GitHub Actions`
+</details>
 
 ---
 
