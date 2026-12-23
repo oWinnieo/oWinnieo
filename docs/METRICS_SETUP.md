@@ -2,6 +2,8 @@
 
 The profile works with the repository-scoped `GITHUB_TOKEN` for public data. To include private and collaborator repositories in the compact overview card, yearly calendar, and anonymized commit index, configure a repository Actions secret named `METRICS_TOKEN`.
 
+For a step-by-step setup, renewal, and verification walkthrough covering both `oWinnieo/oWinnieo` and `oc-workspace/oc-workspace`, see [METRICS_TOKEN_RENEWAL_RUNBOOK.md](./METRICS_TOKEN_RENEWAL_RUNBOOK.md).
+
 Recommended token access:
 
 - Read-only access to repository metadata and contents/commits for every repository that should be counted.
