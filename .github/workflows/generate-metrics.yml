@@ -46,7 +46,8 @@ jobs:
       - name: Generate the contribution calendar and clickable index
         run: node scripts/generate-contribution-index.mjs
         env:
-          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USERNAME: ${{ github.repository_owner }}
           CONTRIBUTION_WEEKS: 8
 
