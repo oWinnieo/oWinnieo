@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-labelledby="title desc">
   <title id="title">oWinnieo — Compact GitHub Overview</title>
-  <desc id="desc">1,144 contributions in the past year across 38 original repositories. Top languages: JavaScript 34.1%, PHP 21.7%, Apex 17.0%, TypeScript 16.6%, Python 3.0%, Other 7.7%.</desc>
+  <desc id="desc">1,148 contributions in the past year across 38 original repositories. Top languages: JavaScript 34.1%, PHP 21.7%, Apex 16.9%, TypeScript 16.7%, Python 3.0%, Other 7.6%.</desc>
   <style>
     .t-title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c96f53; }
     .t-sub   { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #7d7570; }
@@ -15,23 +15,23 @@
 
   <g transform="translate(28, 36)">
     <text class="t-title" x="0" y="0">oWinnieo</text>
-    <text class="t-sub" x="104" y="0">1,144 contributions (past year)  ·  38 repos  ·  39 PRs</text>
+    <text class="t-sub" x="104" y="0">1,148 contributions (past year)  ·  38 repos  ·  39 PRs</text>
 
     <g transform="translate(652, -13)">
-      <rect x="0" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-11 · 0</title></rect>
-      <rect x="18" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-12 · 0</title></rect>
-      <rect x="36" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-13 · 0</title></rect>
-      <rect x="54" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-14 · 0</title></rect>
-      <rect x="72" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-15 · 13</title></rect>
-      <rect x="90" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-16 · 6</title></rect>
-      <rect x="108" y="0" width="14" height="14" rx="3.5" fill="#40c463" opacity="0.92"><title>2026-12-17 · 4</title></rect>
-      <rect x="126" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-18 · 6</title></rect>
-      <rect x="144" y="0" width="14" height="14" rx="3.5" fill="#9be9a8" opacity="0.92"><title>2026-12-19 · 2</title></rect>
-      <rect x="162" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-20 · 12</title></rect>
-      <rect x="180" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-21 · 21</title></rect>
-      <rect x="198" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-22 · 28</title></rect>
-      <rect x="216" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-23 · 10</title></rect>
-      <rect x="234" y="0" width="14" height="14" rx="3.5" fill="#9be9a8" opacity="0.92"><title>2026-12-24 · 1</title></rect>
+      <rect x="0" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-12 · 0</title></rect>
+      <rect x="18" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-13 · 0</title></rect>
+      <rect x="36" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-14 · 0</title></rect>
+      <rect x="54" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-15 · 13</title></rect>
+      <rect x="72" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-16 · 6</title></rect>
+      <rect x="90" y="0" width="14" height="14" rx="3.5" fill="#40c463" opacity="0.92"><title>2026-12-17 · 4</title></rect>
+      <rect x="108" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-18 · 6</title></rect>
+      <rect x="126" y="0" width="14" height="14" rx="3.5" fill="#9be9a8" opacity="0.92"><title>2026-12-19 · 2</title></rect>
+      <rect x="144" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-20 · 12</title></rect>
+      <rect x="162" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-21 · 21</title></rect>
+      <rect x="180" y="0" width="14" height="14" rx="3.5" fill="#216e39" opacity="0.92"><title>2026-12-22 · 28</title></rect>
+      <rect x="198" y="0" width="14" height="14" rx="3.5" fill="#30a14e" opacity="0.92"><title>2026-12-23 · 10</title></rect>
+      <rect x="216" y="0" width="14" height="14" rx="3.5" fill="#40c463" opacity="0.92"><title>2026-12-24 · 5</title></rect>
+      <rect x="234" y="0" width="14" height="14" rx="3.5" fill="#8c8279" opacity="0.16"><title>2026-12-25 · 0</title></rect>
     </g>
   </g>
 
@@ -39,17 +39,17 @@
 
   <g transform="translate(28, 84)">
     <text class="t-label" x="0" y="0">Top Languages</text>
-    <text class="t-foot" x="904" y="0" text-anchor="end">original repos · updated 2026-12-24</text>
+    <text class="t-foot" x="904" y="0" text-anchor="end">original repos · updated 2026-12-25</text>
 
     <clipPath id="barClip">
       <rect x="0" y="12" width="904" height="10" rx="5" />
     </clipPath>
     <g clip-path="url(#barClip)">
-      <rect x="0.0" y="12" width="308.0" height="10" fill="#f1e05a" />
-      <rect x="308.0" y="12" width="196.5" height="10" fill="#4F5D95" />
-      <rect x="504.5" y="12" width="153.4" height="10" fill="#1797c0" />
-      <rect x="657.9" y="12" width="150.1" height="10" fill="#3178c6" />
-      <rect x="808.0" y="12" width="26.8" height="10" fill="#3572A5" />
+      <rect x="0.0" y="12" width="308.2" height="10" fill="#f1e05a" />
+      <rect x="308.2" y="12" width="196.1" height="10" fill="#4F5D95" />
+      <rect x="504.3" y="12" width="153.0" height="10" fill="#1797c0" />
+      <rect x="657.3" y="12" width="150.8" height="10" fill="#3178c6" />
+      <rect x="808.1" y="12" width="26.7" height="10" fill="#3572A5" />
       <rect x="834.8" y="12" width="69.2" height="10" fill="#c7bfb8" />
     </g>
 
@@ -64,11 +64,11 @@
 
       <circle cx="305" cy="-4" r="4.5" fill="#1797c0" />
       <text class="t-label" x="316" y="0">Apex</text>
-      <text class="t-val" x="354" y="0">17.0%</text>
+      <text class="t-val" x="354" y="0">16.9%</text>
 
       <circle cx="455" cy="-4" r="4.5" fill="#3178c6" />
       <text class="t-label" x="466" y="0">TypeScript</text>
-      <text class="t-val" x="548" y="0">16.6%</text>
+      <text class="t-val" x="548" y="0">16.7%</text>
 
       <circle cx="605" cy="-4" r="4.5" fill="#3572A5" />
       <text class="t-label" x="616" y="0">Python</text>
@@ -76,7 +76,7 @@
 
       <circle cx="755" cy="-4" r="4.5" fill="#c7bfb8" />
       <text class="t-label" x="766" y="0">Other</text>
-      <text class="t-val" x="811" y="0">7.7%</text>
+      <text class="t-val" x="811" y="0">7.6%</text>
     </g>
   </g>
 </svg>
